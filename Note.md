@@ -25,7 +25,7 @@
   // Kiểu cơ bản
   let age : number = 20;
   let numbers : number [] = [1,2,3,4,5]
-  // Kiểu TUnple
+  // Kiểu Tunple
   let user : [number, string, boolean] = [1, "Dat", false];
 
   // Kiểu Any tránh sử dụng khi có thể
@@ -35,3 +35,5 @@
   function logMessage(messag: string ) : void {
   console.log(message);
   }
+
+#Hàm Genneric

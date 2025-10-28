@@ -1,3 +1,4 @@
+type Reviews = {};
 type Product = {
   id: number;
   title: string;
